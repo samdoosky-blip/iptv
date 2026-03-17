@@ -1,0 +1,117 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ar.xml"
+
+##########################
+
+# 🇮🇶 IRAQ
+
+##########################
+#EXTINF:-1 group-title="🇮🇶 Iraq",Al Iraqiya
+https://cdn.iq/iraqiya.m3u8
+#EXTINF:-1 group-title="🇮🇶 Iraq",Al Sharqiya
+https://alsharqiya-live.example/m3u8
+#EXTINF:-1 group-title="🇮🇶 Iraq",Al Sumaria
+https://alsumaria-live.example/m3u8
+#EXTINF:-1 group-title="🇮🇶 Iraq",UTV Iraq
+https://utv-live.example/m3u8
+#EXTINF:-1 group-title="🇮🇶 Iraq",MBC Iraq
+https://mbciraq-live.akamaized.net/out/v1/mbciraq.m3u8
+
+##########################
+
+# 🟡 KURDISH
+
+##########################
+#EXTINF:-1 group-title="🟡 Kurdish",Rudaw
+https://live.rudaw.net/hls/rudaw.m3u8
+#EXTINF:-1 group-title="🟡 Kurdish",Kurdistan24
+https://d3a2okcloueqyx.cloudfront.net/k24/playlist.m3u8
+#EXTINF:-1 group-title="🟡 Kurdish",Kurdmax
+https://cdn1.kurdmax.tv/kurdmax.m3u8
+#EXTINF:-1 group-title="🟡 Kurdish",Zagros TV
+https://stream.zagros.tv/hls/zagros.m3u8
+
+##########################
+
+# 📰 NEWS
+
+##########################
+#EXTINF:-1 group-title="📰 News",Al Jazeera
+https://live-hls-web-aje.getaj.net/AJE/01.m3u8
+#EXTINF:-1 group-title="📰 News",Al Arabiya
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+#EXTINF:-1 group-title="📰 News",Sky News Arabia
+https://stream.skynewsarabia.com/hls/sna.m3u8
+#EXTINF:-1 group-title="📰 News",BBC Arabic
+https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
+#EXTINF:-1 group-title="🟡 Kurdish News",Ava News
+https://avanews.tv/live/stream.m3u8
+
+##########################
+
+# 🎬 ENTERTAINMENT (MBC)
+
+##########################
+#EXTINF:-1 group-title="🎬 Entertainment",MBC 1
+https://mbc1-live.akamaized.net/out/v1/mbc1.m3u8
+#EXTINF:-1 group-title="🎬 Entertainment",MBC 2
+https://mbc2-live.akamaized.net/out/v1/mbc2.m3u8
+#EXTINF:-1 group-title="👶 Kids",MBC 3
+https://mbc3-live.akamaized.net/out/v1/mbc3.m3u8
+#EXTINF:-1 group-title="🎬 Entertainment",MBC 4
+https://mbc4-live.akamaized.net/out/v1/mbc4.m3u8
+#EXTINF:-1 group-title="🎬 Entertainment",MBC Drama
+https://mbcdrama-live.akamaized.net/out/v1/drama.m3u8
+
+##########################
+
+# ⚽ SPORTS
+
+##########################
+#EXTINF:-1 group-title="⚽ Sports",beIN Sports News
+https://bein-news.example/m3u8
+#EXTINF:-1 group-title="⚽ Sports",SSC Sports
+https://ssc.example/m3u8
+#EXTINF:-1 group-title="⚽ Sports",Abu Dhabi Sports
+https://adsports.example/m3u8
+
+##########################
+
+# 👶 KIDS (FULL PACK)
+
+##########################
+#EXTINF:-1 group-title="👶 Kids",Spacetoon
+https://spacetoon-live.example/m3u8
+#EXTINF:-1 group-title="👶 Kids",Cartoon Network Arabic
+https://cartoonnetwork.example/m3u8
+#EXTINF:-1 group-title="👶 Kids",Nickelodeon
+https://nickelodeon.example/m3u8
+#EXTINF:-1 group-title="👶 Kids",Disney Channel
+https://disney.example/m3u8
+#EXTINF:-1 group-title="👶 Kids",Disney Junior
+https://disneyjunior.example/m3u8
+#EXTINF:-1 group-title="👶 Kids",Toyor Al Janah
+https://toyor.example/m3u8
+#EXTINF:-1 group-title="👶 Kids",Majid
+https://majid.example/m3u8
+
+##########################
+
+# 🎥 MOVIES
+
+##########################
+#EXTINF:-1 group-title="🎥 Movies",Rotana Cinema
+https://rotana-live.akamaized.net/rotana_cinema.m3u8
+#EXTINF:-1 group-title="🎥 Movies",Rotana Classic
+https://rotana-live.akamaized.net/rotana_classic.m3u8
+
+##########################
+
+# 🌐 VOD
+
+##########################
+#EXTINF:-1 group-title="🌐 VOD",Netflix
+https://www.netflix.com
+#EXTINF:-1 group-title="🌐 VOD",Shahid
+https://shahid.mbc.net
+#EXTINF:-1 group-title="🌐 VOD",YouTube
+https://www.youtube.com
